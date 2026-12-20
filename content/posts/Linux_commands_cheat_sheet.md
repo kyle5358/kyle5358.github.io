@@ -128,5 +128,8 @@ SSH_CLIENT=192.168.86.20 54276 22
 
 ```bash
 $ export WEB_PAGE="http://www.redhat.com/en"
+$ echo $WEB_PAGE
+https:www.redhat.com/en
 ```
 
+#### source
