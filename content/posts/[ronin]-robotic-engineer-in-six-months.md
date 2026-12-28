@@ -1,6 +1,6 @@
 ---
 date: '2026-12-12T16:37:55+08:00'
-draft: true
+draft: false
 title: 'Robotic Engineer in Six Months'
 tags:
   - Hardware

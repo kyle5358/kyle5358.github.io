@@ -1,6 +1,6 @@
 ---
 date: '2026-12-12T17:38:49+08:00'
-draft: true
+draft: false
 title: '[Movez] Robotic Engineer in Six Months'
 tags:
   - Hardware
