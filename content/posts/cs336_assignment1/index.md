@@ -7,6 +7,12 @@ tags:
   - algorithm
 ---
 
+### 训练BPE分词器
+
+**输入：**文本
+
+**输出：**生成的词表（vocabulary）和合并规则（merges）
+
 
 
 （1）tinystory数据集如果不切分，容易被kill进程
@@ -47,3 +53,12 @@ word_count根据最大的pair，扫一遍，更新word_count，再更新pair_cou
 
 ![image-20261030150053359](3.png)
 
+
+
+### 编码解码
+
+输入：文本，vocabulary，merges
+
+encode输出：vocabulary的id序列
+
+decode反过来
