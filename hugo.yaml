@@ -2,6 +2,17 @@ baseURL: "https://kyle5358.github.io/"
 languageCode: zh-cn
 title: Kyle's Blog
 theme: PaperMod
+markup:
+  goldmark:
+    extensions:
+      passthrough:
+        enable: true
+        delimiters:
+          inline:
+            - ['$', '$']
+          block:
+            - ['$$', '$$']
+
 params:
   profileMode:
     enabled: false
